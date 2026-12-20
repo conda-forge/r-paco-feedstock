@@ -3,7 +3,7 @@
 
 package:
   name: r-paco
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ca18c0d8f76c5b272ff054fd61a13d5e0840f2700c43ef063165dd69fca2b0a4
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
